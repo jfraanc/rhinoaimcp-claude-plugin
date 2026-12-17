@@ -1,0 +1,11 @@
+{
+  "name": "rhinoaimcp",
+  "version": "1.0.0",
+  "description": "Connect Claude to Rhino through a local MCP server for AI-assisted 3D modeling, 2D drawing and Grasshopper workflows.",
+  "author": { "name": "Averden LLC", "url": "https://www.rhinoaimcp.com" },
+  "homepage": "https://www.rhinoaimcp.com",
+  "repository": "https://github.com/jfraanc/rhinoaimcp-claude-plugin",
+  "license": "MIT",
+  "keywords": ["rhino", "mcp", "3d-modeling", "grasshopper", "cad"],
+  "mcpServers": "./bundles/rhinoaimcp.mcpb"
+}
